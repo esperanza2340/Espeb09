@@ -1,0 +1,60 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
+}
+
+header{
+    background-color: #0f4c75;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.subtitulo{
+    font-size: 18px;
+}
+
+.tarjeta{
+    background-color: white;
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+h1{
+    color: white;
+}
+
+h2{
+    color: #0077b6;
+}
+
+h3{
+    color: #023e8a;
+}
+
+p{
+    font-size: 17px;
+    text-align: justify;
+    line-height: 1.6;
+}
+
+img{
+    width: 80%;
+    max-width: 500px;
+    display: block;
+    margin: 15px auto;
+    border-radius: 10px;
+}
+
+footer{
+    background-color: #0f4c75;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
